@@ -29,6 +29,7 @@ Interestingly, the only participant who mistook the chatbot for a human was over
 
 This experiment demonstrates that even a relatively simple rule-based chatbot can sometimes create an impression of human conversation. However, imitating human behavior does not necessarily mean understanding language or possessing genuine intelligence.
 
+One possible reason was that some of the chatbot's replies sounded natural and resembled human conversation. This may have made it harder for the participant to recognize that she was interacting with a chatbot. The translation of the responses may also have influenced her perception.
 ### Limitations
 - Small number of participants.
 - Translation may have influenced one result.
