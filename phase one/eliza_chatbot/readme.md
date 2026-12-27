@@ -1,4 +1,4 @@
-## 5. Blind Test Experiment
+## Blind Test Experiment
 
 ### Objective
 The purpose of this experiment was to evaluate whether our ELIZA-style chatbot could imitate human conversation convincingly.
