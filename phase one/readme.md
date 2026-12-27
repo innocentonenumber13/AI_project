@@ -41,7 +41,7 @@ In conclusion, Searle's argument remains convincing in one important respect: **
 
 ---
 
-## 1.2 Farbod Movayed Zade — Intelligence Through the Turing Test
+## 1.2 Farbod moayedzadehrad — Intelligence Through the Turing Test
 
 Defining intelligence has been a fundamental challenge in philosophy and artificial intelligence. Although humans can generally recognize intelligent behavior, determining what intelligence actually means is considerably more difficult. One possible approach was proposed by Alan Turing in 1950, who suggested replacing the question "Can machines think?" with an experimental method known as the Imitation Game, now commonly associated with the Turing Test.
 
@@ -59,7 +59,7 @@ In conclusion, the Turing Test provides a useful operational definition of intel
 
 ---
 
-## 1.3 Ainaz Molashafiey — Intelligence as the Efficiency of Learning New Skills
+## 1.3 Aynaz Molashfi — Intelligence as the Efficiency of Learning New Skills
 
 Intelligence is a concept whose precise definition has always been a subject of debate. Different people have proposed different criteria for identifying intelligence. For example, the Turing Test focuses on a machine's ability to communicate in such a way that a human cannot distinguish it from a real person. On the other hand, John Searle, through his Chinese Room thought experiment, argues that producing correct answers does not necessarily mean that a system truly understands them. However, François Chollet presented a different perspective in 2019. He defined intelligence based on how efficiently a system can learn new skills from limited experience. In other words, what matters is not how much a system already knows, but how quickly it can learn something new.
 
