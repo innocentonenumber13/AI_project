@@ -117,9 +117,9 @@ The distinction between non-intelligent, partially intelligent, and intelligent 
 The following spectrum visualizes our evaluation of the eight examples using two dimensions:
 
 - **Adaptability:** The ability to apply knowledge in new situations.
-- **Learning Ability:** The ability to learn from limited experience.
+- **Learning Ability:**  The ability to learn from limited experience and identify patterns.
 
-The horizontal axis represents learning ability, while the vertical axis represents adaptability. The positions of the examples illustrate our team's classifications and the differences between their abilities.
+The horizontal axis represents learning ability, while the vertical axis represents adaptability. The positions of the examples, along with our ELIZA-style chatbot and the human reference, illustrate our team's classifications and the differences between their abilities.
 
 ![Our Group's Intelligence Spectrum](assets/intelligence-spectrum.png)
 
