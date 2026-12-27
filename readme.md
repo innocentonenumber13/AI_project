@@ -125,26 +125,14 @@ AI-project/
 ├── phase one/
 │   ├── chatbot/
 │   ├── documentation/
-│   └── ...
+│   └── assets/
 │
 ├── phase two/
-│   ├── mini_arc/
-│   ├── puzzles/
-│   ├── solver/
-│   └── ...
 │
 ├── phase three/
-│   ├── neuron/
-│   ├── neural_network/
-│   ├── experiments/
-│   └── ...
 │
 ├── phase four/
-│   ├── research/
-│   ├── implementation/
-│   └── ...
 │
-├── AI_LOG.md
 └── README.md
 ```
 
