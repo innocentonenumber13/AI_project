@@ -1,7 +1,7 @@
 import re
 import time
 import random
-from hoosh import database
+import database
 class Keyword:
     def __init__(self, name, priority=1):
         self.name = name
